@@ -1,0 +1,15 @@
+namirnica, vrsta proizvoda, cijena, količina 
+"Mlijeko", 'Mliječni proizvodi', 1.29, 1
+"Kruh", 'Pekarski proizvodi', 1.49, 1
+"Jaja (10 kom)", 'Osnovne namirnice', 2.99, 2
+"Sir Gouda", 'Mliječni proizvodi', 7.50, 1
+"Jabuke (kg)", 'Voće i povrće', 1.19, 1
+"Banane (kg)", 'Voće i povrće', 1.59, 1
+"Pileća prsa (kg)", 'Meso', 8.99, 2
+"Tjestenina", 'Tjestenina i umaci', 1.09, 4
+"Umak od rajčice", 'Tjestenina i umaci', 0.99, 2
+"Sapun", 'Higijena', 0.89, 1
+"Šampon", 'Higijena', 3.49, 1
+"Čokolada", 'Slatkiši', 1.99, 3
+"Kava", 'Pića', 4.99, 2
+"Sok od naranče", 'Pića', 1.79, 4
